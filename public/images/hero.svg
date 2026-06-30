@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B2F3A;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#6B1F2A;stop-opacity:0.1"/>
+    </linearGradient>
+    <pattern id="fabric" patternUnits="userSpaceOnUse" width="80" height="80" patternTransform="rotate(45)">
+      <rect width="80" height="80" fill="#C9A84C" fill-opacity="0.03"/>
+      <line x1="0" y1="0" x2="0" y2="80" stroke="#1A1A1A" stroke-opacity="0.02" stroke-width="0.5"/>
+      <line x1="0" y1="0" x2="80" y2="0" stroke="#1A1A1A" stroke-opacity="0.02" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="900" fill="#8B2F3A"/>
+  <rect width="1440" height="900" fill="url(#fabric)"/>
+  <rect width="1440" height="900" fill="url(#g1)"/>
+  <!-- Curtain folds -->
+  <g opacity="0.15">
+    <rect x="100" y="0" width="4" height="900" fill="#1A1A1A"/>
+    <rect x="250" y="0" width="4" height="900" fill="#1A1A1A"/>
+    <rect x="400" y="0" width="4" height="900" fill="#1A1A1A"/>
+    <rect x="550" y="0" width="4" height="900" fill="#1A1A1A"/>
+    <rect x="700" y="0" width="4" height="900" fill="#1A1A1A"/>
+    <rect x="850" y="0" width="4" height="900" fill="#1A1A1A"/>
+    <rect x="1000" y="0" width="4" height="900" fill="#1A1A1A"/>
+    <rect x="1150" y="0" width="4" height="900" fill="#1A1A1A"/>
+    <rect x="1300" y="0" width="4" height="900" fill="#1A1A1A"/>
+  </g>
+  <!-- Curtain swoop -->
+  <path d="M0,900 Q360,600 720,750 Q1080,900 1440,800 L1440,900 Z" fill="#C9A84C" opacity="0.08"/>
+  <path d="M0,900 Q360,700 720,850 Q1080,900 1440,850 L1440,900 Z" fill="#FAF7F2" opacity="0.05"/>
+</svg>
